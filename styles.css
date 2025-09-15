@@ -1,0 +1,129 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9f9f9; 
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+h2 {
+    position: absolute;
+    top: 2%;
+    width: 100%;
+    font-size: 2rem;
+    font-weight: 500;
+    color: #333333; 
+    letter-spacing: 1px;
+    text-align: center;
+    margin: 0;
+    animation: slideDown 0.8s ease-out;
+}
+
+#container {
+    width: 380px;
+    height: 420px;
+    background-color: #ffffff; 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08); 
+    animation: scaleUp 0.4s ease-in-out;
+}
+
+.inputText {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+.inputText input {
+    width: 93.5%;
+    height: 90%;
+    padding: 5px 10px;
+    font-size: 1.2em;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    background-color: #fafafa;
+    color: #222222;
+    font-weight: 500;
+    text-align: right;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.inputText input:focus {
+    transform: scale(1.01);
+    background-color: #f0f0f0;
+    outline: none;
+}
+
+.buttons-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 60px);
+    gap: 10px;
+}
+
+.buttons-container button {
+    width: 100%;
+    height: 100%;
+    font-size: 1.1em;
+    font-weight: 500;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    background-color: #ffffff;
+    color: #333333;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.buttons-container button:hover {
+    background-color: #f2f2f2;
+    transform: scale(1.03);
+}
+
+/* Color for buttons */
+.button-DEL,
+.button-PLUS,
+.button-MINUS,
+.button-MULTIPLY,
+.button-DIVIDE,
+.button-DOT {
+    background-color: #eeeeee !important;
+    color: #222222 !important;
+}
+
+.button-EQUALS {
+    background-color: #4caf50 !important; 
+    color: #ffffff !important;
+}
+
+.button-0 {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 5;
+    grid-row-end: 5;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0.95); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
